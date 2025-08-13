@@ -1,0 +1,33 @@
+/* globals.css */
+
+/* Reset styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base typography and colors */
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  color: #0070f3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Layout helper */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
